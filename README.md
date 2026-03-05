@@ -3,7 +3,7 @@ A React project that displays travel destinations like a digital travel journal.
 
 # Tech used:
 
-React
-JavaScript
-HTML
-CSS
+React,
+JavaScript,
+HTML,
+CSS,
